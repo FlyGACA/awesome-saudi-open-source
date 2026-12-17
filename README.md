@@ -217,6 +217,7 @@ Integrations and themes built to interact with Saudi government open data platfo
 | [balsm-health/tawakkalna_sdk_flutter](https://github.com/balsm-health/tawakkalna_sdk_flutter) | GitHub | Dart | Flutter SDK for integrating services with the Tawakkalna digital identity super app. |
 | [MahmoudAdel1996/dga-ui](https://github.com/MahmoudAdel1996/dga-ui) | GitHub | CSS | Government-style Bootstrap theme matching the Digital Government Authority (DGA) design language. |
 | [Esturban/open_ksa](https://github.com/Esturban/open_ksa) | GitHub | Python | Python utility for automating data extraction from the Kingdom of Saudi Arabia Open Data Platform. |
+| [saudiwe/saudi-arabia-ai-statistics-2026](https://github.com/saudiwe/saudi-arabia-ai-statistics-2026) | GitHub | CSV/JSON | Saudi Arabia AI Statistics 2026 — open dataset of official Saudi AI-economy indicators (24,693 AI commercial registrations, +31% YoY; establishment adoption, public awareness, talent) from the Ministry of Commerce, SDAIA and GASTAT (CC BY 4.0). DOI: https://doi.org/10.5281/zenodo.25190857 |
 
 ---
 
