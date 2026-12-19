@@ -1,0 +1,72 @@
+name: Suggest a project
+description: Propose an open-source project with Saudi context for the list.
+title: "Suggest: owner/repository"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Please check the [inclusion criteria](https://github.com/FlyGACA/awesome-saudi-open-source/blob/main/CONTRIBUTING.md#inclusion-criteria) first.
+        A maintainer verifies every field before the project is added.
+  - type: input
+    id: url
+    attributes:
+      label: Repository URL
+      placeholder: https://github.com/owner/repository
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - AI/ML & Arabic NLP
+        - Aviation & Aerospace
+        - Compliance, Privacy & PDPL
+        - Data Science & GIS
+        - Developer Tools & SDKs
+        - E-Commerce & Salla Ecosystem
+        - E-Invoicing & ZATCA
+        - Education & Open Science
+        - FinTech & Payments
+        - Open Data & GovTech
+        - Real Estate & PropTech
+        - SaaS, ERP & POS
+        - Related lists
+        - New category (explain below)
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: One-line description
+      description: What it does, factually, with no marketing words.
+    validations:
+      required: true
+  - type: textarea
+    id: saudi-context
+    attributes:
+      label: Saudi context
+      description: Who builds it, or which Saudi use case it serves (for example ZATCA, Nafath, Saudi datasets, Saudi airports).
+    validations:
+      required: true
+  - type: input
+    id: licence
+    attributes:
+      label: Licence (SPDX identifier)
+      placeholder: MIT
+    validations:
+      required: true
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: The repository is public, not archived and not a fork of a listed project.
+          required: true
+        - label: It has an open-source (or open data) licence file.
+          required: true
+        - label: It has had a push within the last two years.
+          required: true
+        - label: It is not already in the list.
+          required: true
+        - label: I am the author or a maintainer of this project.

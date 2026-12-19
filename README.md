@@ -1,342 +1,277 @@
 ![Saudi Open Source: A community directory of projects with Saudi context.](./.github/readme/banner.png)
 
-
-## From discovery to contribution
-
-```mermaid
-flowchart LR
-    Need["A problem to solve"] --> Browse["Browse a category"]
-    Browse --> Inspect["Check source and license"]
-    Inspect --> Evaluate["Review maintenance and fit"]
-    Evaluate -->|Useful| Adopt["Try the project"]
-    Evaluate -->|Missing entry| Contribute["Suggest an update"]
-```
-
 <a id="saudi-open-source"></a>
 
 # Saudi Open Source
 
-A community directory of projects with Saudi context.
+A community directory of open-source projects with Saudi context: tools, libraries and datasets built in Saudi Arabia or built for Saudi use cases such as ZATCA e-invoicing, Saudi identity services, Saudi aviation and Arabic-language work.
 
-[Repository](https://github.com/iflygaca/awesome-saudi-open-source)
-
-
-Explore tools, datasets and libraries with Saudi context. Inclusion is a discovery aid, not a certification of maintenance, safety, regulatory compliance or production readiness. Check each repository and license before adoption.
+Inclusion is a discovery aid, not a certification of maintenance, safety, regulatory compliance or production readiness. Check each repository and its licence before adoption.
 
 > [!NOTE]
 > **Independent Community Directory:** This is an independent community-curated index, not officially affiliated with any government entity or commercial organization. Projects are included based on technical merit, utility, and open-source licensing.
+>
+> The list is hosted in the FlyGACA organisation but is a community directory: listing a project does not mean its owner endorses this list or FlyGACA.
 
----
+<div dir="rtl">
 
-<a id="-categories"></a>
+<a id="arabic-introduction"></a>
 
-![awesome-saudi-open-source project overview: capabilities, source locations and verification](.github/readme/overview.svg)
+## مقدمة بالعربية
 
-<a id="find-a-project-that-fits"></a>
+دليل مجتمعي لمشاريع مفتوحة المصدر ذات صلة بالمملكة العربية السعودية: أدوات ومكتبات ومجموعات بيانات طُوّرت في المملكة، أو طُوّرت لحالات استخدام سعودية مثل الفوترة الإلكترونية لدى هيئة الزكاة والضريبة والجمارك، وخدمات الهوية الرقمية، والطيران في المملكة، ومعالجة اللغة العربية.
 
-<details>
-<summary>On this page</summary>
+إدراج أي مشروع هنا وسيلةٌ للتعريف به فقط، وليس شهادةً على صيانته أو أمانه أو امتثاله للأنظمة أو جاهزيته للإنتاج. راجع كل مستودع وترخيصه قبل الاعتماد عليه.
 
+**دليل مجتمعي مستقل:** هذا الفهرس مستقل ويُنسَّق بجهود المجتمع، وليس تابعاً رسمياً لأي جهة حكومية أو تجارية. تُختار المشاريع بحسب جودتها التقنية وفائدتها وترخيصها المفتوح. تُستضاف القائمة في منظمة فلاي قاكا على GitHub، لكنها دليل مجتمعي، ولا يعني إدراج مشروع أن مالكه يتبنّى هذه القائمة أو فلاي قاكا.
+
+فلاي قاكا مشروع تعليمي مستقل، وغير تابع للهيئة العامة للطيران المدني (GACA) ولا لحكومة المملكة العربية السعودية، وغير معتمد منهما. الهيئة هي المصدر الرسمي.
+
+</div>
+
+Fly GACA is an independent educational project, not affiliated with, endorsed by or operated by the General Authority of Civil Aviation (GACA) or the Government of Saudi Arabia. GACA (gaca.gov.sa) is the authoritative source.
+
+<a id="contents"></a>
+
+## Contents
+
+- [مقدمة بالعربية (Arabic introduction)](#arabic-introduction)
+- [How to read an entry](#how-to-read-an-entry)
 - [Find a project that fits](#find-a-project-that-fits)
-- [Categories](#categories)
 - [AI/ML & Arabic NLP](#aiml-arabic-nlp)
-- [E-Invoicing & ZATCA](#e-invoicing-zatca)
-- [E-Commerce & Salla Ecosystem](#e-commerce-salla-ecosystem)
-- [Developer Tools & SDKs](#developer-tools-sdks)
-- [FinTech & Payments](#fintech-payments)
+- [Aviation & Aerospace](#aviation-aerospace)
 - [Compliance, Privacy & PDPL](#compliance-privacy-pdpl)
+- [Data Science & GIS](#data-science-gis)
+- [Developer Tools & SDKs](#developer-tools-sdks)
+- [E-Commerce & Salla Ecosystem](#e-commerce-salla-ecosystem)
+- [E-Invoicing & ZATCA](#e-invoicing-zatca)
+- [Education & Open Science](#education-open-science)
+- [FinTech & Payments](#fintech-payments)
 - [Open Data & GovTech](#open-data-govtech)
 - [Real Estate & PropTech](#real-estate-proptech)
 - [SaaS, ERP & POS](#saas-erp-pos)
-- [Data Science & GIS](#data-science-gis)
-- [Education & Open Science](#education-open-science)
-- [Contribution Guidelines](#contribution-guidelines)
-- [Keep this guide healthy](#keep-this-guide-healthy)
+- [Related lists](#related-lists)
+- [Contributing](#contribution-guidelines)
+- [Keep this list healthy](#keep-this-list-healthy)
 - [License](#license)
 
-</details>
+<a id="how-to-read-an-entry"></a>
+
+## How to read an entry
+
+Every entry has the same shape:
+
+```markdown
+- [owner/repository](https://github.com/owner/repository) - What it does and its Saudi context. `Licence` · Primary language
+```
+
+- **Licence** is the SPDX identifier from the repository's licence file. `No licence` means GitHub found no licence file: you have no right to reuse that code until the owner adds one.
+- **Unmaintained** marks a repository with no push for more than two years. It may still work; check it before you depend on it.
+- Entries are sorted alphabetically within each category. Metadata was checked on 19 December 2026.
+
+<a id="find-a-project-that-fits"></a>
 
 ## Find a project that fits
 
+```mermaid
+flowchart LR
+    Need["A problem to solve"] --> Browse["Browse a category"]
+    Browse --> Inspect["Check source and licence"]
+    Inspect --> Evaluate["Review maintenance and fit"]
+    Evaluate -->|Useful| Adopt["Try the project"]
+    Evaluate -->|Missing entry| Contribute["Suggest a project"]
+```
+
 | Need | Start with | Check before adopting |
 | --- | --- | --- |
-| Arabic language tooling | AI/ML & Arabic NLP | Data handling, model license and supported inputs |
-| Merchant integrations | E-Invoicing or E-Commerce | API compatibility and repository tests |
-| Data and research | Open Data, GIS or Education | Provenance and redistribution license |
-| Reusable infrastructure | Developer Tools & SDKs | Maintenance activity and release notes |
+| Arabic language tooling | [AI/ML & Arabic NLP](#aiml-arabic-nlp) | Data handling, model licence and supported inputs |
+| Aviation data and learning | [Aviation & Aerospace](#aviation-aerospace) | Not for operational use: always check the official AIP and GACA |
+| Merchant integrations | [E-Invoicing & ZATCA](#e-invoicing-zatca), [E-Commerce](#e-commerce-salla-ecosystem) | API compatibility and repository tests |
+| Data and research | [Open Data](#open-data-govtech), [Data Science & GIS](#data-science-gis) | Provenance and redistribution licence |
+| Reusable infrastructure | [Developer Tools & SDKs](#developer-tools-sdks) | Maintenance activity and release notes |
 
-Use GitHub's page outline or browser find to jump to a category. Entries are discovery leads; validate the original repository before depending on it.
-
-<a id="categories"></a>
-
-## Categories
-
-- [🤖 AI/ML & Arabic NLP](#-aiml--arabic-nlp)
-- [🧾 E-Invoicing & ZATCA](#-e-invoicing--zatca)
-- [🛍️ E-Commerce & Salla Ecosystem](#️-e-commerce--salla-ecosystem)
-- [🛠️ Developer Tools & SDKs](#️-developer-tools--sdks)
-- [💳 FinTech & Payments](#-fintech--payments)
-- [🛡️ Compliance, Privacy & PDPL](#️-compliance-privacy--pdpl)
-- [🏛️ Open Data & GovTech](#️-open-data--govtech)
-- [🏢 Real Estate & PropTech](#-real-estate--proptech)
-- [📊 SaaS, ERP & POS](#-saas-erp--pos) (1 project)
-- [📈 Data Science & GIS](#-data-science--gis) (1 project)
-- [🎓 Education & Open Science](#-education--open-science) (1 project)
+![awesome-saudi-open-source project overview: capabilities, source locations and verification](.github/readme/overview.svg)
 
 ---
-
-<a id="-aviation--mission-critical-systems"></a>
-
-<a id="-aiml--arabic-nlp"></a>
 
 <a id="aiml-arabic-nlp"></a>
 
 ## AI/ML & Arabic NLP
 
-Artificial intelligence, natural language processing, and grounding frameworks specialized for Saudi legal, business, and linguistic domains.
+Artificial intelligence and language processing for Saudi legal, business and linguistic domains.
 
-| Project | Repository | Language | Description |
-| :--- | :--- | :--- | :--- |
-| [Samix2026/saudi-legal-ai-framework](https://github.com/Samix2026/saudi-legal-ai-framework) | GitHub | HTML | Open-source framework for adapting AI assistants and legal workflows to the Saudi Arabian regulatory and judicial environment. |
-| [rn0x/farraghli](https://github.com/rn0x/farraghli) | GitHub | JavaScript | Desktop application for transcribing speech from audio/video using Whisper, featuring Arabic UI, translation, and SRT export. |
-| [Aajil-Labs/arabic-pii-py](https://github.com/Aajil-Labs/arabic-pii-py) | GitHub | Python | Local-first, reversible PII tokenization CLI and proxy keeping Arabic personal data out of LLM training streams. |
-| [nasser-gh/Tabayyan](https://github.com/nasser-gh/Tabayyan) | GitHub | Python | Saudi-aware PII detection and redaction validating National ID, Iqama, IBAN, CR, and +966 numbers for PDPL/NDMO compliance. |
+- [HasanBGit/Saudi-Dialect-ALLaM](https://github.com/HasanBGit/Saudi-Dialect-ALLaM) - Code for LoRA fine-tuning of the ALLaM-7B model to generate Saudi dialect text (Hijazi and Najdi), with evaluation scripts; code only, no weights. `Apache-2.0` · Jupyter Notebook
+- [rn0x/farraghli](https://github.com/rn0x/farraghli) - Desktop app that transcribes speech from audio and video with Whisper, with an Arabic interface, translation and SRT export. `MIT` · JavaScript
+- [Samix2026/saudi-legal-ai-framework](https://github.com/Samix2026/saudi-legal-ai-framework) - Framework for adapting AI assistants and legal workflows to the Saudi legal and judicial environment. `MIT` · Python
 
----
+<a id="aviation-aerospace"></a>
 
-<a id="-e-invoicing--zatca"></a>
+## Aviation & Aerospace
 
-<a id="e-invoicing-zatca"></a>
+Aviation learning tools and aeronautical datasets for Saudi Arabia. None of these is approved for flight, maintenance or operational use: the official Saudi AIP and GACA publications are the authority.
 
-## E-Invoicing & ZATCA
-
-ZATCA (Zakat, Tax and Customs Authority) e-invoicing implementations, SDKs, and cryptographic signing libraries for Fatoora Phase 1 & Phase 2 compliance.
-
-| Project | Repository | Language | Description |
-| :--- | :--- | :--- | :--- |
-| [SallaApp/ZATCA](https://github.com/SallaApp/ZATCA) | GitHub | PHP | Unofficial package maintained by Salla to help developers implement ZATCA (Fatoora) QR code generation for e-invoicing. |
-| [ToraTora1399/zatca-qr-invoice-pipeline](https://github.com/ToraTora1399/zatca-qr-invoice-pipeline) | GitHub | HTML | ZATCA QR code generator for Easy Digital Downloads (WordPress) invoices. |
-| [wes4m/zatca-xml-js](https://github.com/wes4m/zatca-xml-js) | GitHub | TypeScript | An implementation of Saudi Arabia ZATCA's E-Invoicing requirements, processes, and UBL 2.1 XML standards. |
-| [lavaloon-eg/ksa_compliance](https://github.com/lavaloon-eg/ksa_compliance) | GitHub | Python | KSA Compliance application for e-invoicing, built as an ERPNext/Frappe extension. |
-| [Saleh7/php-zatca-xml](https://github.com/Saleh7/php-zatca-xml) | GitHub | PHP | PHP library for generating ZATCA Fatoora e-invoices, cryptographic signatures, QR codes, and submitting to ZATCA servers. |
-| [axenda/zatca](https://github.com/axenda/zatca) | GitHub | TypeScript | TypeScript utility for ZATCA Fatoora QR code generation required for commercial transactions in Saudi Arabia. |
-| [mrsool/zatca](https://github.com/mrsool/zatca) | GitHub | Ruby | Ruby gem for generating ZATCA compliant invoices, signing payloads, and transmitting to the Fatoora portal. |
-| [aljbri/Zatca.Net](https://github.com/aljbri/Zatca.Net) | GitHub | C# | .NET library implementing ZATCA Phase 2 compliance and invoice validation. |
-| [prgayman/laravel-zatca](https://github.com/prgayman/laravel-zatca) | GitHub | PHP | Laravel package to generate, validate, and sign the QR code required for ZATCA e-invoicing. |
-| [mabaega/ZatcaPython](https://github.com/mabaega/ZatcaPython) | GitHub | Python | Python reference implementation for ZATCA Phase 2 clearance and reporting integration. |
-| [iabdelgawaad/ZATCA](https://github.com/iabdelgawaad/ZATCA) | GitHub | Kotlin | Android and handheld POS implementation of the ZATCA TLV barcode standard. |
-| [Haraj-backend/zatca-sdk-go](https://github.com/Haraj-backend/zatca-sdk-go) | GitHub | Go | High-throughput Go package for generating and validating ZATCA QR codes. |
-| [me-zo/e_invoice_qrcode_reader](https://github.com/me-zo/e_invoice_qrcode_reader) | GitHub | Dart | Flutter application for scanning, decoding, and validating KSA ZATCA e-invoice QR codes. |
-
----
-
-<a id="-e-commerce--salla-ecosystem"></a>
-
-<a id="️-e-commerce--salla-ecosystem"></a>
-
-<a id="e-commerce-salla-ecosystem"></a>
-
-## E-Commerce & Salla Ecosystem
-
-Platforms, SDKs, merchant integration layers, and starter templates powering the Saudi e-commerce ecosystem.
-
-| Project | Repository | Language | Description |
-| :--- | :--- | :--- | :--- |
-| [SallaApp/theme-raed](https://github.com/SallaApp/theme-raed) | GitHub | Twig | Modern starter storefront theme for Salla stores supporting native Arabic RTL layouts and fast checkout. |
-| [SallaApp/laravel-starter-kit](https://github.com/SallaApp/laravel-starter-kit) | GitHub | PHP | Starter template for building Salla marketplace apps on Laravel, with OAuth2 and webhooks wired up. |
-| [SallaApp/oauth2-merchant](https://github.com/SallaApp/oauth2-merchant) | GitHub | PHP | Salla OAuth client library providing secure delegated access to merchant stores. |
-| [SallaApp/express-starter-kit](https://github.com/SallaApp/express-starter-kit) | GitHub | JavaScript | Node.js Express starter kit for rapid Salla app development and event subscription. |
-| [adshaa/salla-mcp-server](https://github.com/adshaa/salla-mcp-server) | GitHub | TypeScript | Model Context Protocol (MCP) server for Salla e-commerce — manage stores and products using AI assistants. |
-
----
-
-<a id="-developer-tools--sdks"></a>
-
-<a id="️-developer-tools--sdks"></a>
-
-<a id="developer-tools-sdks"></a>
-
-## Developer Tools & SDKs
-
-General-purpose utilities, design system implementations, and APIs created by Saudi developers.
-
-| Project | Repository | Language | Description |
-| :--- | :--- | :--- | :--- |
-| [dralshehri/hijridate](https://github.com/dralshehri/hijridate) | GitHub | Python | Accurate Hijri-Gregorian date conversion and calendar arithmetic based on the astronomical Umm al-Qura calendar. |
-| [Haraj-backend/hex-monscape](https://github.com/Haraj-backend/hex-monscape) | GitHub | Go | Interactive game designed to teach Hexagonal Architecture — onboarding reference for the Haraj engineering team. |
-| [mazin-musleh/NDS-vanilla](https://github.com/mazin-musleh/NDS-vanilla) | GitHub | JavaScript | Vanilla HTML/CSS/JS zero-dependency implementation of Saudi Arabia's National Design System (NDS). |
-| [alhoqbani/smsa-webservice](https://github.com/alhoqbani/smsa-webservice) | GitHub | PHP | SMSA Express web service API client for shipping label generation and parcel tracking. |
-
----
-
-<a id="-fintech--payments"></a>
-
-<a id="fintech-payments"></a>
-
-## FinTech & Payments
-
-Financial data feeds, market APIs, and banking integration libraries for Saudi enterprises.
-
-| Project | Repository | Language | Description |
-| :--- | :--- | :--- | :--- |
-| [sahmk-sa/sahmk-python](https://github.com/sahmk-sa/sahmk-python) | GitHub | Python | Official Python SDK for SAHMK — Tadawul market data, stock financials, and real-time quotes. |
-| [sahmk-sa/sahmk-mcp](https://github.com/sahmk-sa/sahmk-mcp) | GitHub | Python | SAHMK Model Context Protocol server enabling AI agents to query Saudi capital market data. |
-| [a-almazyad/saudi-iban-generator](https://github.com/a-almazyad/saudi-iban-generator) | GitHub | HTML | Generate valid Saudi IBANs with bank identification, clipboard copy, and checksum verification. |
-| [itsystematic/optima_payment](https://github.com/itsystematic/optima_payment) | GitHub | Python | Saudi payment workflow extensions for ERPNext: post-dated cheques, bank guarantees, and letters of credit. |
-
----
-
-<a id="-compliance-privacy--pdpl"></a>
-
-<a id="️-compliance-privacy--pdpl"></a>
+- [FlyGACA/.github](https://github.com/FlyGACA/.github) - Organisation defaults of FlyGACA, a Saudi civil-aviation education project: community health files, a new-repository starter kit and a Markdown content gate that checks GACAR citation format and Arabic/English parity. `MIT` · JavaScript
+- [FlyGACA/C172](https://github.com/FlyGACA/C172) - Bilingual Arabic/English educational digital twin of a Cessna 172N from a Saudi aviation-education project: WebGL viewer and a flight model with figures cited to the pilot's operating handbook. `MIT (code only; 3D model, figures and handbook all rights reserved)` · Python
+- [M-AlGhazali/Research-and-Innovation-department-SANS-project](https://github.com/M-AlGhazali/Research-and-Innovation-department-SANS-project) - Masar, a student project for Saudi Air Navigation Services (SANS): maps and datasets of the published departure routes from King Abdulaziz International Airport, Jeddah (OEJN), with fuel, CO2, noise and population layers. `MIT (code); data CC-BY-4.0 / ODbL; AIP pages excluded` · HTML
+- [matarlive/saudi-airports-arabic-dataset](https://github.com/matarlive/saudi-airports-arabic-dataset) - JSON and CSV dataset of the 34 IATA-coded airports in Saudi Arabia, with Arabic and English names, ICAO codes, regions and coordinates. `MIT` · Data
+- [matarlive/saudi-airports-geojson](https://github.com/matarlive/saudi-airports-geojson) - The same 34 Saudi airports as GeoJSON, with one file per Saudi region and a feature schema. `MIT (code); data CC0-1.0` · Data
 
 <a id="compliance-privacy-pdpl"></a>
 
 ## Compliance, Privacy & PDPL
 
-Tooling dedicated to data residency, audit trails, and compliance with the Saudi Personal Data Protection Law (PDPL).
+Tooling for data protection and compliance with the Saudi Personal Data Protection Law (PDPL).
 
-| Project | Repository | Language | Description |
-| :--- | :--- | :--- | :--- |
-| [imohad/pdpl-scanner](https://github.com/imohad/pdpl-scanner) | GitHub | Python | Automated compliance scanner for Saudi Arabia's PDPL — gates CI on cross-border transfer, encryption, and consent violations. |
-
----
-
-<a id="-open-data--govtech"></a>
-
-<a id="️-open-data--govtech"></a>
-
-<a id="open-data-govtech"></a>
-
-## Open Data & GovTech
-
-Integrations and themes built to interact with Saudi government open data platforms and design languages.
-
-| Project | Repository | Language | Description |
-| :--- | :--- | :--- | :--- |
-| [balsm-health/tawakkalna_sdk_flutter](https://github.com/balsm-health/tawakkalna_sdk_flutter) | GitHub | Dart | Flutter SDK for integrating services with the Tawakkalna digital identity super app. |
-| [MahmoudAdel1996/dga-ui](https://github.com/MahmoudAdel1996/dga-ui) | GitHub | CSS | Government-style Bootstrap theme matching the Digital Government Authority (DGA) design language. |
-| [Esturban/open_ksa](https://github.com/Esturban/open_ksa) | GitHub | Python | Python utility for automating data extraction from the Kingdom of Saudi Arabia Open Data Platform. |
-| [saudiwe/saudi-arabia-ai-statistics-2026](https://github.com/saudiwe/saudi-arabia-ai-statistics-2026) | GitHub | CSV/JSON | Saudi Arabia AI Statistics 2026 — open dataset of official Saudi AI-economy indicators (24,693 AI commercial registrations, +31% YoY; establishment adoption, public awareness, talent) from the Ministry of Commerce, SDAIA and GASTAT (CC BY 4.0). DOI: https://doi.org/10.5281/zenodo.25190857 |
-
----
-
-<a id="-real-estate--proptech"></a>
-
-<a id="real-estate-proptech"></a>
-
-## Real Estate & PropTech
-
-PropTech platforms and real estate data repositories.
-
-| Project | Repository | Language | Description |
-| :--- | :--- | :--- | :--- |
-| [iRaed/pm-os](https://github.com/iRaed/pm-os) | GitHub | PHP | Property Management Operating System built on Laravel for commercial and residential estates. |
-| [civillizard/Saudi-Real-Estate-Data](https://github.com/civillizard/Saudi-Real-Estate-Data) | GitHub | Jupyter | Open dataset of 4.93M transactions from MOJ and REGA (2018–2025) across all 13 Saudi provinces. |
-
----
-
-<a id="-saas-erp--pos"></a>
-
-<a id="saas-erp-pos"></a>
-
-## SaaS, ERP & POS
-
-Point-of-sale and enterprise resource planning software tailored for Saudi merchants.
-
-| Project | Repository | Language | Description |
-| :--- | :--- | :--- | :--- |
-| [Beveren-Software-Inc/KLiK_PoS](https://github.com/Beveren-Software-Inc/KLiK_PoS) | GitHub | TypeScript | Open-source Point of Sale for ERPNext with native ZATCA Phase 2 Fatoora support. |
-
----
-
-<a id="-data-science--gis"></a>
+- [Aajil-Labs/arabic-pii-py](https://github.com/Aajil-Labs/arabic-pii-py) - Local-first, reversible PII tokenisation (CLI and proxy) that keeps Arabic and Gulf personal data out of LLM requests. `Apache-2.0` · Python
+- [imohad/pdpl-scanner](https://github.com/imohad/pdpl-scanner) - Compliance scanner for Saudi Arabia's PDPL that gates CI on cross-border transfer, encryption, consent and logging findings, with Arabic and English reports. `MIT` · Python
+- [nasser-gh/Tabayyan](https://github.com/nasser-gh/Tabayyan) - Saudi-aware PII detection and redaction for LLM pipelines, checksum-validating National ID, Iqama, IBAN, CR, VAT and +966 numbers, with a PDPL/NDMO audit trail. `Apache-2.0` · Python
 
 <a id="data-science-gis"></a>
 
 ## Data Science & GIS
 
-Spatial datasets and geographic boundary utilities for the Kingdom.
+Spatial datasets and geographic boundaries for the Kingdom.
 
-| Project | Repository | Language | Description |
-| :--- | :--- | :--- | :--- |
-| [wjdanalharthi/GeoJSON-of-Saudi-Arabia-Regions](https://github.com/wjdanalharthi/GeoJSON-of-Saudi-Arabia-Regions) | GitHub | Jupyter | Script that compiles GeoJSON polygons for all Saudi Arabia administrative governorates and regions. |
+- [homaily/Saudi-Arabia-Regions-Cities-and-Districts](https://github.com/homaily/Saudi-Arabia-Regions-Cities-and-Districts) - Saudi Arabia's 13 regions, over 4,500 cities and 3,700 districts in Arabic and English, with boundaries, as JSON, GeoJSON and MySQL. `GPL-2.0` · Python · **Unmaintained** (last push 2022-01)
+- [wjdanalharthi/GeoJSON-of-Saudi-Arabia-Regions](https://github.com/wjdanalharthi/GeoJSON-of-Saudi-Arabia-Regions) - Script that builds GeoJSON polygons of Saudi Arabia's regions and governorates. `No licence` · Jupyter Notebook · **Unmaintained** (last push 2020-06)
 
----
+<a id="developer-tools-sdks"></a>
 
-<a id="-education--open-science"></a>
+## Developer Tools & SDKs
+
+General-purpose utilities, design systems and API clients with Saudi context.
+
+- [alhazmy13/Saudi-ID-Validator](https://github.com/alhazmy13/Saudi-ID-Validator) - Validates Saudi National ID and Iqama numbers, with the same function in more than a dozen languages. `MIT` · Swift
+- [alhoqbani/smsa-webservice](https://github.com/alhoqbani/smsa-webservice) - Client for the SMSA Express web service: shipment creation, labels and tracking with the Saudi courier. `MIT` · PHP · **Unmaintained** (last push 2022-12)
+- [dralshehri/hijridate](https://github.com/dralshehri/hijridate) - Hijri-Gregorian date conversion based on the Umm al-Qura calendar, the official calendar of Saudi Arabia. `MIT` · Python
+- [emran-alhaddad/Saudi-Riyal-Font](https://github.com/emran-alhaddad/Saudi-Riyal-Font) - Community-maintained font for the new Saudi Riyal currency symbol, for web, mobile and desktop. `OFL-1.1` · CSS
+- [Haraj-backend/hex-monscape](https://github.com/Haraj-backend/hex-monscape) - Small game that teaches Hexagonal Architecture; the onboarding reference of the engineering team at Haraj, a Saudi marketplace. `MIT` · Go
+- [mazin-musleh/NDS-vanilla](https://github.com/mazin-musleh/NDS-vanilla) - Framework-free HTML/CSS/JS implementation of Saudi Arabia's National Design System (Platforms Code), Arabic RTL first. `MIT` · JavaScript
+- [xsoh/moment-hijri](https://github.com/xsoh/moment-hijri) - Moment.js plugin for the Hijri calendar based on Umm al-Qura calculations. `MIT` · JavaScript
+
+<a id="e-commerce-salla-ecosystem"></a>
+
+## E-Commerce & Salla Ecosystem
+
+Platforms, SDKs and starter templates for the Saudi e-commerce ecosystem.
+
+- [adshaa/salla-mcp-server](https://github.com/adshaa/salla-mcp-server) - Model Context Protocol server for managing Salla stores, products and orders from AI assistants. `MIT` · TypeScript
+- [SallaApp/express-starter-kit](https://github.com/SallaApp/express-starter-kit) - Node.js Express starter kit for building Salla apps and handling their events. `No licence` · JavaScript
+- [SallaApp/laravel-starter-kit](https://github.com/SallaApp/laravel-starter-kit) - Laravel starter template for Salla marketplace apps, with OAuth2 and webhooks wired up. `No licence` · PHP
+- [SallaApp/oauth2-merchant](https://github.com/SallaApp/oauth2-merchant) - Salla OAuth client library for delegated access to merchant stores. `MIT` · PHP
+- [SallaApp/theme-raed](https://github.com/SallaApp/theme-raed) - Starter storefront theme for Salla stores with Arabic RTL layouts. `No licence` · Twig
+
+<a id="e-invoicing-zatca"></a>
+
+## E-Invoicing & ZATCA
+
+Implementations of the Zakat, Tax and Customs Authority (ZATCA) e-invoicing requirements (Fatoora), phases 1 and 2.
+
+- [aljbri/Zatca.Net](https://github.com/aljbri/Zatca.Net) - .NET library for ZATCA e-invoicing requirements. `LGPL-2.1` · C# · **Unmaintained** (last push 2022-04)
+- [axenda/zatca](https://github.com/axenda/zatca) - TypeScript package for generating ZATCA Fatoora QR codes. `MIT` · TypeScript · **Unmaintained** (last push 2023-07)
+- [ERPGulf/zatca_erpgulf](https://github.com/ERPGulf/zatca_erpgulf) - ZATCA Phase 2 e-invoicing app for ERPNext/Frappe. `MIT` · Python
+- [Haraj-backend/zatca-sdk-go](https://github.com/Haraj-backend/zatca-sdk-go) - Go package for generating and validating ZATCA QR codes. `MIT` · Go · **Unmaintained** (last push 2021-12)
+- [iabdelgawaad/ZATCA](https://github.com/iabdelgawaad/ZATCA) - ZATCA TLV QR code generation for Android phones and handheld POS devices. `No licence` · Kotlin · **Unmaintained** (last push 2022-04)
+- [lavaloon-eg/ksa_compliance](https://github.com/lavaloon-eg/ksa_compliance) - KSA e-invoicing compliance app for ERPNext/Frappe. `AGPL-3.0` · Python
+- [mabaega/ZatcaPython](https://github.com/mabaega/ZatcaPython) - Python example of ZATCA Phase 2 clearance and reporting integration. `No licence` · Python
+- [me-zo/e_invoice_qrcode_reader](https://github.com/me-zo/e_invoice_qrcode_reader) - Flutter app that scans and decodes KSA ZATCA e-invoice QR codes. `No licence` · Dart · **Unmaintained** (last push 2022-06)
+- [mrsool/zatca](https://github.com/mrsool/zatca) - Ruby library for generating ZATCA e-invoices and QR codes and submitting them to ZATCA. `MIT` · Ruby · **Unmaintained** (last push 2024-02)
+- [prgayman/laravel-zatca](https://github.com/prgayman/laravel-zatca) - Laravel package that generates and signs the ZATCA e-invoicing QR code. `MIT` · PHP · **Unmaintained** (last push 2023-02)
+- [Saleh7/php-zatca-xml](https://github.com/Saleh7/php-zatca-xml) - PHP library for ZATCA Fatoora e-invoices: XML, signatures, QR codes and submission to ZATCA. `MIT` · PHP
+- [SallaApp/ZATCA](https://github.com/SallaApp/ZATCA) - PHP package maintained by Salla for generating ZATCA Fatoora QR codes. `MIT` · PHP
+- [wes4m/zatca-xml-js](https://github.com/wes4m/zatca-xml-js) - TypeScript implementation of ZATCA e-invoicing processes and UBL 2.1 XML. `MIT` · TypeScript · **Unmaintained** (last push 2024-03)
 
 <a id="education-open-science"></a>
 
 ## Education & Open Science
 
-Platforms promoting open science, curriculum sharing, and educational advancement in Saudi Arabia.
+Open science and learning communities in Saudi Arabia.
 
-| Project | Repository | Language | Description |
-| :--- | :--- | :--- | :--- |
-| [Open-Science-Community-Saudi-Arabia/OSCSA_Website](https://github.com/Open-Science-Community-Saudi-Arabia/OSCSA_Website) | GitHub | HTML | Official open-source portal for the Open Science Community Saudi Arabia. |
+- [Open-Science-Community-Saudi-Arabia/OSCSA_Website](https://github.com/Open-Science-Community-Saudi-Arabia/OSCSA_Website) - Website of the Open Science Community Saudi Arabia. `MIT` · HTML
+
+<a id="fintech-payments"></a>
+
+## FinTech & Payments
+
+Market data, payments and banking integrations for Saudi businesses.
+
+- [a-almazyad/saudi-iban-generator](https://github.com/a-almazyad/saudi-iban-generator) - Generates checksum-valid Saudi IBANs for testing, with bank identification. `No licence` · HTML
+- [itsystematic/optima_payment](https://github.com/itsystematic/optima_payment) - ERPNext payment extensions for Saudi businesses: post-dated cheques, bank guarantees and letters of credit. `GPL-3.0` · Python
+- [moyasar/moyasar-flutter](https://github.com/moyasar/moyasar-flutter) - Flutter SDK of Moyasar, a Saudi payment gateway: cards with 3DS, Apple Pay, Samsung Pay and STC Pay. `MIT` · Dart
+- [sahmk-sa/sahmk-mcp](https://github.com/sahmk-sa/sahmk-mcp) - SAHMK Model Context Protocol server that lets AI agents query Saudi stock market data. `MIT` · Python
+- [sahmk-sa/sahmk-python](https://github.com/sahmk-sa/sahmk-python) - Python SDK for SAHMK: Saudi stock market (Tadawul) quotes and financials. `MIT` · Python
+
+<a id="open-data-govtech"></a>
+
+## Open Data & GovTech
+
+Integrations with Saudi government platforms, design languages and open data.
+
+- [balsm-health/tawakkalna_sdk_flutter](https://github.com/balsm-health/tawakkalna_sdk_flutter) - Flutter SDK for integrating services with Tawakkalna, the Saudi government services app. `MIT` · Dart
+- [Esturban/open_ksa](https://github.com/Esturban/open_ksa) - Python utility for downloading data from the Saudi Open Data Platform. `MIT` · Python
+- [MahmoudAdel1996/dga-ui](https://github.com/MahmoudAdel1996/dga-ui) - Bootstrap theme following the Digital Government Authority (DGA) design language. `MIT` · CSS
+- [mohamad-zatar/saudi-nafath-integration](https://github.com/mohamad-zatar/saudi-nafath-integration) - PHP SDK and Laravel bridge for Nafath identity verification, with signed-callback verification. `MIT` · PHP
+- [saudiwe/saudi-arabia-ai-statistics-2026](https://github.com/saudiwe/saudi-arabia-ai-statistics-2026) - Dataset of Saudi AI-economy indicators compiled from the Ministry of Commerce, SDAIA and GASTAT. `CC-BY-4.0` · Data
+
+<a id="real-estate-proptech"></a>
+
+## Real Estate & PropTech
+
+Property management and real estate data.
+
+- [civillizard/Saudi-Real-Estate-Data](https://github.com/civillizard/Saudi-Real-Estate-Data) - Dataset of 4.93 million real estate transactions from the Ministry of Justice and REGA (2018-2025) across the 13 Saudi regions. `MIT` · Jupyter Notebook
+- [iRaed/pm-os](https://github.com/iRaed/pm-os) - Laravel property management system with an Arabic interface, for residential and commercial estates. `MIT` · PHP
+
+<a id="saas-erp-pos"></a>
+
+## SaaS, ERP & POS
+
+Point-of-sale and ERP software for Saudi merchants.
+
+- [Beveren-Software-Inc/KLiK_PoS](https://github.com/Beveren-Software-Inc/KLiK_PoS) - Point of sale for ERPNext with ZATCA Phase 2 support. `AGPL-3.0` · TypeScript
+
+<a id="related-lists"></a>
+
+## Related lists
+
+- [SaudiOpenSourceCommunity/SaudiOSS](https://github.com/SaudiOpenSourceCommunity/SaudiOSS) - Arabic list of Saudi open-source projects, kept by the Saudi Open Source Community. `MIT` · Astro
 
 ---
-
-<a id="-contribution-guidelines"></a>
 
 <a id="contribution-guidelines"></a>
 
-## Contribution Guidelines
+## Contributing
 
-Want to add your project or suggest improvements?
+Suggest a project with the [suggestion form](https://github.com/FlyGACA/awesome-saudi-open-source/issues/new?template=suggest-a-project.yml), or open a pull request. The inclusion criteria and the entry format are in [CONTRIBUTING.md](CONTRIBUTING.md). In short: Saudi context, an open-source licence, recent maintenance and no duplicate.
 
-1. **Eligibility Criteria:**
-   - Open-source license (MIT, Apache 2.0, GPL, or similar)
-   - Created or maintained primarily by Saudi developers, teams, or organizations
-   - Active repository with meaningful commits and clear documentation
-2. **Format:** Submit your project following the table schema:
-   ```markdown
-   | [Owner/Repository](https://github.com/...) | ⭐ Repository | Language | Brief description highlighting Saudi context |
-   ```
-3. **Submit a PR:** Fork this repo, add your entry under the most fitting category, and open a Pull Request!
+<a id="keep-this-list-healthy"></a>
 
----
+## Keep this list healthy
 
-<a id="-license"></a>
+Both checks need only Node.js 20 or later and run from the repository root:
+
+```bash
+node .github/scripts/check-readmes.mjs   # repository paths and section links in README files
+node .github/scripts/check-links.mjs     # external links in Markdown files (network)
+```
+
+GitHub Actions runs both on every pull request and once a week. Review screenshots and the Mermaid diagram by eye.
+
+[GACAR and Saudi AIP cross-reference](REGULATORY-CROSSWALK.md): repository topics, official sections, editions and review gaps.
 
 <a id="license"></a>
 
-## Keep this guide healthy
-
-Run the dependency-free documentation check from the repository root:
-
-```bash
-node .github/scripts/check-readmes.mjs
-```
-
-It checks tracked README links to repository paths and sections on the same page. Review external URLs, screenshots and Mermaid diagrams separately. Update feature claims only when the source and release evidence support them.
-
 ## License
 
-This list is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](LICENSE).
+This list is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](LICENSE). Each listed project keeps its own licence.
 
 ---
 
 <div align="center">
 
-**Celebrating Saudi Open-Source Craftsmanship**
+[Suggest a project](https://github.com/FlyGACA/awesome-saudi-open-source/issues/new?template=suggest-a-project.yml) · [Report a broken link](https://github.com/FlyGACA/awesome-saudi-open-source/issues) · [Repository](https://github.com/FlyGACA/awesome-saudi-open-source)
 
-[Contribute](https://github.com/iflygaca/awesome-saudi-open-source/pulls) · [Report Broken Links](https://github.com/iflygaca/awesome-saudi-open-source/issues) · [Star ⭐](https://github.com/iflygaca/awesome-saudi-open-source)
-
-<sub>🇸🇦 صنع بكل فخر بأيدي مطورين سعوديين · Crafted with Pride by Saudi Developers</sub>
-
-</div>
-
----
-
----
-
-<div align="center">
-
-<sub dir="rtl">🇸🇦 صنع في المملكة العربية السعودية</sub><br />
-<sub>Crafted with excellence in Saudi Arabia</sub>
+<sub dir="rtl">🇸🇦 صُنع في المملكة العربية السعودية</sub><br />
+<sub>Made in Saudi Arabia</sub>
 
 </div>
-
-[GACAR and Saudi AIP cross-reference](REGULATORY-CROSSWALK.md) — repository topics, official sections, editions and review gaps.
