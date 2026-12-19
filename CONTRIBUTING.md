@@ -1,113 +1,60 @@
 # Contributing to Awesome Saudi Open Source
 
-First off, thanks for your interest in contributing! We're excited to have you help grow this list of Saudi open-source projects.
+Thank you for helping grow this list of open-source projects with Saudi context. You can suggest a project with the [suggestion form](https://github.com/FlyGACA/awesome-saudi-open-source/issues/new?template=suggest-a-project.yml) or open a pull request yourself.
 
-## Guidelines
+## Inclusion criteria
 
-### Adding a New Project
+A project is listed only when it meets **all** of these:
 
-Before submitting a pull request, make sure your project meets these criteria:
+1. **Saudi context.** It is built or maintained by people or organisations in Saudi Arabia, **or** it exists for a Saudi use case (for example ZATCA e-invoicing, Nafath, Tawakkalna, Saudi National ID/Iqama, Saudi datasets, Saudi airspace or airports, Arabic in its Saudi dialects). The entry's description must say what the Saudi context is.
+2. **Open-source licence.** The repository has a licence file with an OSI-approved licence (MIT, Apache-2.0, GPL, LGPL, AGPL, BSD, MPL and similar), or an open data licence (CC0, CC BY, ODbL) for datasets. Non-commercial (NC) or no-derivatives (ND) terms do not qualify. Some older entries have no licence file; they are marked `No licence` and new entries without one are not accepted.
+3. **Maintained.** The repository is public, not archived, and has had a push within the last two years. Entries that later pass two years without a push are kept but marked **Unmaintained**; entries that are deleted or archived are removed.
+4. **Not a duplicate.** The repository is not a fork or copy of a listed project, and it is not already listed.
+5. **Usable.** It has a README that explains what it does and how to start.
 
-- **Open-source license:** Must have an open-source license (MIT, Apache 2.0, GPL, BSD, or similar)
-- **Saudi connection:** Primarily developed or maintained by Saudi developers/organizations
-- **Quality:** Has meaningful documentation (README with at least basic usage info)
-- **Activity:** Has at least 5+ stars, or demonstrates active development
-- **Completeness:** Has multiple commits and a clear commit history
+We do not accept closed-source projects, private repositories, spam or pure marketing pages. Self-submissions are welcome when the project meets the criteria; say that you are the author.
 
-### Format
+## Entry format
 
-When adding a project, use this format in the appropriate section table:
+One line per project, in the most fitting category, in alphabetical order (case-insensitive) by `owner/repository`:
 
 ```markdown
-| [Project Name](https://github.com/owner/repo) | ⭐ Stars | Language | Brief description of what the project does |
+- [owner/repository](https://github.com/owner/repository) - What it does and its Saudi context. `MIT` · Python
 ```
 
-- **Project Name:** Exact name as it appears on GitHub
-- **Stars:** Current star count (will update in future versions)
-- **Language:** Primary programming language
-- **Description:** 1-2 sentences describing the project's purpose and key features
+- **Name:** `owner/repository` exactly as on GitHub.
+- **Description:** one sentence, factual, no marketing words ("amazing", "revolutionary", "best"). State the Saudi context.
+- **Licence:** the SPDX identifier from the licence file, in backticks. Use `No licence` only for existing entries.
+- **Language:** GitHub's primary language, or `Data` for datasets.
+- **Unmaintained:** append `· **Unmaintained** (last push YYYY-MM)` when the last push is more than two years old.
 
-### Finding the Right Category
+Do not add star counts or live badges: they go stale and some need tokens.
 
-- **E-Invoicing & ZATCA:** Projects for ZATCA e-invoicing, Fatoora QR, compliance
-- **E-Commerce:** Salla integrations, storefronts, shopping cart solutions
-- **Developer Tools:** Utilities, SDKs, date conversion, design systems
-- **FinTech & Payments:** Banking, market data, payment processing, IBAN tools
-- **Compliance & Privacy:** PDPL compliance, PII detection, data protection
-- **Open Data & GovTech:** Government services, public data, official integrations
-- **Real Estate & PropTech:** Property management, real estate data
-- **AI/ML & NLP:** Machine learning, language processing, legal AI
-- **SaaS/ERP/POS:** Enterprise software, point of sale systems
-- **Data Science:** Data analysis, geospatial, research
-- **Education & Learning:** Educational resources, community learning
+## Categories
 
-### Style Guidelines
+AI/ML & Arabic NLP · Aviation & Aerospace · Compliance, Privacy & PDPL · Data Science & GIS · Developer Tools & SDKs · E-Commerce & Salla Ecosystem · E-Invoicing & ZATCA · Education & Open Science · FinTech & Payments · Open Data & GovTech · Real Estate & PropTech · SaaS, ERP & POS · Related lists.
 
-- Keep descriptions factual and concise
-- Avoid marketing language (no "amazing," "revolutionary," etc.)
-- Use the active voice
-- Include the project's main use case or domain
-- Mention key features if they're notable (e.g., RTL support, Arabic support, ZATCA integration)
+To propose a new category, open an issue naming the category, at least three projects that would fit it, and why it helps.
 
-### Updating Existing Entries
+Aviation entries must not present themselves as operational sources. The official Saudi AIP and GACA publications are the authority.
 
-- Fix typos or improve descriptions
-- Update star counts (if significantly different)
-- Move projects to more appropriate categories if needed
-- Add missing projects to existing categories
+## Pull request process
 
-### What We Don't Accept
+1. Fork the repository and create a branch, for example `add/owner-repository`.
+2. Add the entry as described above and fill in the pull request checklist.
+3. Run the checks from the repository root (Node.js 20 or later, no install step):
 
-- Closed-source projects
-- Non-Saudi projects (unless they specifically support Saudi use cases)
-- Projects without open-source licenses
-- Abandoned projects with no activity for 2+ years (unless still widely used)
-- Duplicate entries
-- Self-promotion or spam
+   ```bash
+   node .github/scripts/check-readmes.mjs
+   node .github/scripts/check-links.mjs
+   ```
 
-## PR Process
+4. Open the pull request. The same checks run in GitHub Actions. Maintainers aim to review within a week and may ask for changes.
 
-1. **Fork** the repository
-2. **Create a branch:** `git checkout -b add/project-name`
-3. **Make your changes** following the guidelines above
-4. **Commit with a clear message:** `git commit -m "Add Project Name to Category"`
-5. **Push to your fork:** `git push origin add/project-name`
-6. **Open a Pull Request** with:
-   - Clear title: "Add ProjectName" or "Update ProjectName"
-   - Description: Why is this project valuable for Saudi developers?
-   - Link to the GitHub repo
+## Updating or removing entries
 
-## Review Process
+Fix descriptions, licences, languages, renamed URLs and maintenance marks with a pull request, and say what you checked (for example the output of `gh api repos/owner/repository`). To ask for a removal, open an issue or a pull request explaining why.
 
-- Maintainers will review your PR within a week
-- We may ask for clarifications or adjustments
-- Once approved, your project will be merged and added to the list
+## Code of conduct
 
-## Questions?
-
-- Check if your question is answered in the README
-- Look at existing issues for similar questions
-- Open an issue with the label `question` for other inquiries
-
-## Star Updates
-
-We update star counts periodically. If you see outdated star counts, you can:
-1. Open an issue with the tag `update-stars`
-2. Include the project name and current star count
-
-## Special Requests
-
-### New Categories
-
-If you think a project deserves its own category, open an issue with:
-- Category name
-- Projects that would fit
-- Why this category is important for Saudi developers
-
-## Code of Conduct
-
-Be respectful and inclusive. We're celebrating the Saudi developer community and want this to be a welcoming space for everyone.
-
----
-
-**Thank you for contributing! 🇸🇦**
+Be respectful and inclusive. This list celebrates the Saudi developer community and should be a welcoming place for everyone.
